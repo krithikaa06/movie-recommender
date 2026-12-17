@@ -19,8 +19,7 @@ openai/gpt-oss-20b via Groq API
 (Catalogue-only recommendations, pandas-computed filters, spoiler limits, no personal data, human review)
 
 ## Live App Link
-(Paste your Streamlit Community Cloud URL here)
-
+[App Link](https://movie-recommender-4rayrcpnkfbzfbcckaej2d.streamlit.app/)
 ## Run locally
 1. `pip install -r requirements.txt`
 2. `python generate_data.py`
