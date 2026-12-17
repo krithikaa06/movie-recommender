@@ -1,0 +1,181 @@
+movie_id,title,language,genres,year,rating,plot
+M0113,The Silent Letter,Tamil,Mystery|Action,2007,7.5,A coded message sends Tara on a search through a quiet school.
+M0165,The Gentle Festival,English,Thriller|Action|Romance,2000,7.0,Arjun notices something odd in a quiet school and starts asking dangerous questions.
+M0020,The Paper Garden,English,Sci-Fi|Drama,2006,6.5,Ravi joins a small crew testing new technology in a busy city.
+M0105,The Distant Orchard,Telugu,Mystery|Comedy,2023,5.5,Ravi is asked to solve a puzzling disappearance in a research outpost.
+M0179,The Lucky Canvas,English,Mystery|Drama|Comedy,2000,6.6,A coded message sends Lena on a search through an old theatre.
+M0041,The Golden Echo,Hindi,Drama|Horror,1991,8.3,Neel struggles to hold a community together in a coastal town.
+M0003,The Frozen Orchard,Hindi,Adventure,2005,5.1,Asha leads a small team on a long journey beginning in an old theatre.
+M0060,The Neon Shadow,Hindi,Mystery|Action,2018,5.7,Priya is asked to solve a puzzling disappearance in a research outpost.
+M0109,The Scarlet Echo,Hindi,Sci-Fi|Horror,2006,5.9,Neel discovers a strange device in a busy city that changes how time is felt.
+M0027,The Distant Festival,English,Romance|Action|Sci-Fi,2015,7.4,Two old friends reunite in a busy city and rethink what they mean to each other.
+M0048,The Hollow River,Telugu,Sci-Fi|Thriller|Romance,2000,8.8,Asha discovers a strange device in a night train that changes how time is felt.
+M0070,The Wild Tide,Hindi,Family|Romance|Mystery,2011,5.6,Arjun and the kids of a quiet school set out to repair a beloved landmark.
+M0108,The Hidden Kite,Hindi,Romance|Mystery|Drama,2004,6.1,Two old friends reunite in a floating market and rethink what they mean to each other.
+M0093,The Lucky Harbor,Hindi,Action|Sci-Fi|Romance,1994,4.7,Zoya takes on a high-speed mission across a quiet school.
+M0175,The Wandering Whisper,Tamil,Adventure|Action|Romance,1996,6.0,Vikram leads a small team on a long journey beginning in a mountain village.
+M0115,The Velvet Door,Tamil,Horror|Family|Sci-Fi,2009,7.6,Ravi spends a stormy night in a mountain village where small things keep going wrong.
+M0010,The Wild Signal,Hindi,Romance,2025,4.5,Meera meets a stranger in an old theatre and a slow friendship begins.
+M0059,The Borrowed Summit,Hindi,Adventure|Thriller,1993,6.8,Neel follows an old map through a busy city in search of a lost treasure.
+M0168,The Golden Signal,Tamil,Horror|Family|Adventure,1999,5.6,Strange sounds begin to echo through a floating market after Vikram arrives.
+M0015,The Paper Whisper,Tamil,Drama|Horror,2005,6.9,Meera returns to a floating market and must face a long-standing family question.
+M0025,The Frozen Journey,Malayalam,Sci-Fi|Horror,2005,5.3,Zoya discovers a strange device in a coastal town that changes how time is felt.
+M0067,The Hidden Whisper,Tamil,Mystery|Action|Family,2009,7.5,A coded message sends Neel on a search through a research outpost.
+M0151,The Broken Station,Hindi,Thriller|Family|Adventure,2023,5.3,Dev notices something odd in a busy city and starts asking dangerous questions.
+M0065,The Paper Shadow,English,Comedy|Drama|Action,2019,4.4,Priya accidentally becomes the star of an old theatre and tries to keep up the act.
+M0073,The Scarlet Festival,Hindi,Family|Comedy|Drama,1998,8.6,"A curious child, Neel, befriends an unusual visitor in a busy city."
+M0049,The Restless Summit,English,Horror|Drama|Romance,2005,4.5,Strange sounds begin to echo through a coastal town after Kabir arrives.
+M0176,The Gentle Train,Hindi,Mystery|Adventure,1992,4.2,Tara is asked to solve a puzzling disappearance in a research outpost.
+M0116,The Neon Garden,English,Mystery|Comedy,2007,6.2,A coded message sends Neel on a search through a research outpost.
+M0160,The Silent Journey,French,Adventure|Drama|Romance,1998,5.2,Asha leads a small team on a long journey beginning in a quiet school.
+M0004,The Lucky River,Tamil,Mystery,1994,7.5,Omar is asked to solve a puzzling disappearance in a busy city.
+M0046,The Broken Compass,French,Comedy|Adventure|Mystery,2012,5.1,Ravi accidentally becomes the star of a coastal town and tries to keep up the act.
+M0040,The Lucky Summit,English,Horror|Thriller,1994,6.1,Strange sounds begin to echo through a floating market after Ila arrives.
+M0006,The Crimson Train,Tamil,Adventure,2020,5.2,Dev leads a small team on a long journey beginning in an old theatre.
+M0094,The Lucky Echo,Hindi,Horror|Comedy,1997,6.3,Strange sounds begin to echo through a quiet school after Zoya arrives.
+M0056,The Wild Journey,Hindi,Adventure|Mystery|Sci-Fi,2025,5.7,Priya leads a small team on a long journey beginning in a night train.
+M0127,The Wandering Station,Hindi,Romance|Mystery|Horror,2025,8.8,Ila meets a stranger in an old theatre and a slow friendship begins.
+M0139,The Hidden Signal,Hindi,Thriller|Action,2022,4.7,"With only one night to act, Meera races against the clock in an old theatre."
+M0044,The Crimson Harbor,English,Mystery|Comedy|Romance,1998,8.3,Ravi is asked to solve a puzzling disappearance in a night train.
+M0052,The Golden Tide,Malayalam,Mystery|Action|Sci-Fi,1995,5.4,A coded message sends Omar on a search through a research outpost.
+M0177,The Golden Bridge,Hindi,Thriller|Adventure|Mystery,2010,4.8,"With only one night to act, Tara races against the clock in a research outpost."
+M0019,The Salted Door,Tamil,Thriller|Action,1996,7.7,Priya notices something odd in a night train and starts asking dangerous questions.
+M0156,The Silent River,English,Sci-Fi|Family|Romance,2023,5.8,Priya joins a small crew testing new technology in an old theatre.
+M0096,The Gentle Mirror,Tamil,Horror|Romance|Thriller,1992,5.5,Strange sounds begin to echo through a busy city after Kabir arrives.
+M0107,The Borrowed Canvas,English,Thriller|Action,2025,7.6,"With only one night to act, Sam races against the clock in a research outpost."
+M0017,The Brave Train,English,Comedy|Family,1996,4.4,Priya accidentally becomes the star of a mountain village and tries to keep up the act.
+M0122,The Distant Door,English,Romance|Drama|Horror,2023,4.4,Two old friends reunite in an old theatre and rethink what they mean to each other.
+M0130,The Restless Echo,English,Horror|Mystery|Sci-Fi,1993,7.9,Strange sounds begin to echo through a quiet school after Meera arrives.
+M0047,The Salted Kite,English,Drama|Comedy,2005,4.6,Nila returns to a research outpost and must face a long-standing family question.
+M0134,The Lucky Orchard,Hindi,Thriller|Romance,1996,6.5,Tara notices something odd in a mountain village and starts asking dangerous questions.
+M0022,The Rusty Signal,Tamil,Adventure|Comedy|Romance,1999,6.7,Lena leads a small team on a long journey beginning in a floating market.
+M0131,The Rusty Whisper,Hindi,Adventure|Horror,1999,5.7,Vikram follows an old map through a night train in search of a lost treasure.
+M0099,The Crimson Market,French,Drama|Sci-Fi|Romance,2013,6.7,Ravi struggles to hold a community together in a floating market.
+M0167,The Electric Canvas,Malayalam,Action|Family|Drama,2015,5.5,Ravi takes on a high-speed mission across a mountain village.
+M0063,The Scarlet Signal,English,Mystery|Horror|Action,1993,7.0,Nila is asked to solve a puzzling disappearance in an old theatre.
+M0033,The Velvet Echo,English,Romance|Action,2011,4.5,Sam meets a stranger in an old theatre and a slow friendship begins.
+M0055,The Broken Orchard,Tamil,Family|Mystery|Comedy,2004,6.0,Sam and the kids of a quiet school set out to repair a beloved landmark.
+M0009,The Broken Shadow,English,Drama,1998,6.1,Ila struggles to hold a community together in an old theatre.
+M0057,The Electric Garden,Hindi,Drama|Romance|Mystery,2024,8.8,Nila returns to an old theatre and must face a long-standing family question.
+M0112,The Lucky Station,Malayalam,Romance|Sci-Fi,2013,4.6,Two old friends reunite in a floating market and rethink what they mean to each other.
+M0034,The Wild Clock,Tamil,Thriller|Comedy,2020,7.1,Ila notices something odd in a floating market and starts asking dangerous questions.
+M0119,The Crimson Letter,Telugu,Romance|Comedy|Family,2001,4.6,Vikram meets a stranger in a busy city and a slow friendship begins.
+M0110,The Scarlet Kite,Hindi,Romance|Mystery,2013,8.1,Tara meets a stranger in a busy city and a slow friendship begins.
+M0080,The Hollow Whisper,Malayalam,Adventure|Sci-Fi,2018,4.5,Asha leads a small team on a long journey beginning in a mountain village.
+M0085,The Hollow Canvas,English,Mystery|Horror,2005,6.5,Omar is asked to solve a puzzling disappearance in a research outpost.
+M0138,The Neon Train,English,Action|Comedy,2013,6.8,Kabir takes on a high-speed mission across a night train.
+M0117,The Quiet Clock,Hindi,Action|Drama|Romance,1997,5.4,"A former champion, Sam, is pulled back into a fight in a coastal town."
+M0039,The Restless Harbor,Hindi,Romance|Action|Drama,2010,8.5,Lena meets a stranger in a mountain village and a slow friendship begins.
+M0002,The Golden River,Korean,Drama,2002,7.6,Vikram struggles to hold a community together in a research outpost.
+M0166,The Distant Station,Tamil,Comedy|Romance,2006,7.3,Asha and a hopeless friend plan a harmless prank in a research outpost that grows out of hand.
+M0136,The Broken Market,Telugu,Family|Action,2018,5.2,Sam and the kids of a research outpost set out to repair a beloved landmark.
+M0024,The Neon Journey,Korean,Adventure|Horror|Thriller,2005,8.3,Dev follows an old map through a coastal town in search of a lost treasure.
+M0155,The Borrowed Mirror,Telugu,Romance|Drama,2013,5.8,Lena meets a stranger in a research outpost and a slow friendship begins.
+M0051,The Hidden Tide,Hindi,Sci-Fi|Family|Thriller,2023,8.8,Neel joins a small crew testing new technology in a research outpost.
+M0078,The Wandering Journey,Hindi,Sci-Fi|Mystery|Horror,2010,8.3,Zoya discovers a strange device in an old theatre that changes how time is felt.
+M0150,The Forgotten Kite,Tamil,Comedy|Sci-Fi|Action,2013,6.2,Ila and a hopeless friend plan a harmless prank in a floating market that grows out of hand.
+M0148,The Broken Garden,English,Thriller|Romance,2019,4.2,Ravi notices something odd in an old theatre and starts asking dangerous questions.
+M0023,The Wandering River,Hindi,Comedy|Action,1992,8.5,Omar accidentally becomes the star of a busy city and tries to keep up the act.
+M0005,The Wandering Garden,Malayalam,Comedy,1994,6.6,Neel and a hopeless friend plan a harmless prank in an old theatre that grows out of hand.
+M0158,The Distant Kite,Tamil,Drama|Action|Family,1998,8.3,Arjun struggles to hold a community together in a research outpost.
+M0125,The Paper Canvas,Malayalam,Mystery|Family|Sci-Fi,2010,4.8,Neel is asked to solve a puzzling disappearance in a research outpost.
+M0174,The Restless Door,English,Comedy|Horror|Mystery,2002,5.8,Meera and a hopeless friend plan a harmless prank in a floating market that grows out of hand.
+M0012,The Golden Station,Tamil,Horror,2014,5.3,Strange sounds begin to echo through a floating market after Sam arrives.
+M0008,The Salted Mirror,Tamil,Romance,2011,8.0,Omar meets a stranger in an old theatre and a slow friendship begins.
+M0083,The Hidden Train,Tamil,Romance|Mystery|Family,2009,8.5,Tara meets a stranger in a coastal town and a slow friendship begins.
+M0087,The Brave Letter,English,Mystery|Action|Horror,2019,8.2,Zoya is asked to solve a puzzling disappearance in a research outpost.
+M0042,The Neon Summit,English,Action|Horror|Adventure,2024,8.0,Neel takes on a high-speed mission across an old theatre.
+M0037,The Broken Door,French,Adventure|Mystery|Sci-Fi,2018,7.1,Ila leads a small team on a long journey beginning in a mountain village.
+M0147,The Electric Lantern,Tamil,Romance|Sci-Fi,2012,6.7,Ila meets a stranger in a research outpost and a slow friendship begins.
+M0101,The Brave Compass,Tamil,Thriller|Drama,2025,5.0,Omar notices something odd in a quiet school and starts asking dangerous questions.
+M0062,The Distant Market,English,Adventure|Horror,2004,7.9,Ila leads a small team on a long journey beginning in a research outpost.
+M0100,The Brave Tide,Tamil,Drama|Romance|Family,2003,7.2,Ravi returns to a quiet school and must face a long-standing family question.
+M0171,The Frozen Kite,Telugu,Mystery|Sci-Fi|Drama,2021,9.0,A coded message sends Neel on a search through a night train.
+M0103,The Golden Whisper,Hindi,Thriller|Comedy,2005,6.9,Arjun notices something odd in a night train and starts asking dangerous questions.
+M0132,The Restless Clock,English,Thriller|Romance|Action,2011,8.1,Dev notices something odd in a quiet school and starts asking dangerous questions.
+M0153,The Scarlet Whisper,Hindi,Thriller|Family|Sci-Fi,2012,7.1,"With only one night to act, Priya races against the clock in a coastal town."
+M0001,The Electric Shadow,Tamil,Thriller,2020,8.7,Priya notices something odd in a floating market and starts asking dangerous questions.
+M0164,The Rusty River,Hindi,Sci-Fi|Drama,2023,8.5,Priya discovers a strange device in an old theatre that changes how time is felt.
+M0162,The Midnight Bridge,French,Mystery|Romance|Thriller,1994,6.2,A coded message sends Lena on a search through a mountain village.
+M0104,The Electric Island,English,Thriller|Horror,1994,6.4,"With only one night to act, Kabir races against the clock in a research outpost."
+M0061,The Restless Whisper,English,Romance|Horror,1993,4.8,Two old friends reunite in an old theatre and rethink what they mean to each other.
+M0092,The Wild Echo,Malayalam,Thriller|Adventure,2013,6.7,"With only one night to act, Arjun races against the clock in a night train."
+M0043,The Quiet Door,Hindi,Horror|Family|Comedy,2015,7.6,Strange sounds begin to echo through a coastal town after Lena arrives.
+M0053,The Wandering Mirror,Malayalam,Sci-Fi|Comedy|Family,2001,6.4,Priya joins a small crew testing new technology in a quiet school.
+M0013,The Golden Compass,Tamil,Thriller|Drama|Action,1993,6.9,Tara notices something odd in a coastal town and starts asking dangerous questions.
+M0111,The Forgotten Signal,French,Sci-Fi|Horror|Comedy,2009,5.8,Lena discovers a strange device in a research outpost that changes how time is felt.
+M0030,The Wild River,English,Sci-Fi|Mystery,1997,7.6,Sam joins a small crew testing new technology in a floating market.
+M0146,The Hollow Letter,French,Family|Comedy|Horror,2006,7.7,"A curious child, Meera, befriends an unusual visitor in a quiet school."
+M0029,The Velvet Whisper,Tamil,Mystery|Drama|Action,2017,4.0,Vikram is asked to solve a puzzling disappearance in a floating market.
+M0159,The Salted Compass,English,Sci-Fi|Mystery,2025,6.7,Arjun joins a small crew testing new technology in a mountain village.
+M0086,The Paper Train,Korean,Family|Action|Comedy,2019,8.5,Meera and the kids of a research outpost set out to repair a beloved landmark.
+M0007,The Electric Signal,Tamil,Romance,2017,5.8,Two old friends reunite in a coastal town and rethink what they mean to each other.
+M0141,The Hollow Summit,Korean,Comedy|Sci-Fi,2011,8.0,Ravi accidentally becomes the star of a night train and tries to keep up the act.
+M0031,The Distant Journey,Tamil,Horror|Action|Thriller,2014,7.4,Sam spends a stormy night in a floating market where small things keep going wrong.
+M0076,The Velvet Station,English,Family|Drama|Mystery,2014,5.0,Meera and the kids of a night train set out to repair a beloved landmark.
+M0095,The Rusty Festival,Tamil,Drama|Family,2025,5.6,Meera returns to a research outpost and must face a long-standing family question.
+M0079,The Wild Festival,English,Comedy|Sci-Fi|Family,2014,5.9,Neel accidentally becomes the star of a coastal town and tries to keep up the act.
+M0014,The Broken Summit,English,Mystery|Family,2023,4.8,Arjun is asked to solve a puzzling disappearance in a busy city.
+M0018,The Golden Harbor,Hindi,Romance|Drama|Sci-Fi,2018,8.2,Two old friends reunite in a night train and rethink what they mean to each other.
+M0128,The Silent Lantern,French,Mystery|Family|Thriller,2018,4.5,A coded message sends Meera on a search through a mountain village.
+M0172,The Golden Kite,English,Comedy|Romance|Horror,2005,5.1,Ravi and a hopeless friend plan a harmless prank in a coastal town that grows out of hand.
+M0154,The Quiet Journey,English,Horror|Sci-Fi,2000,8.8,Ila spends a stormy night in a coastal town where small things keep going wrong.
+M0120,The Scarlet Clock,Hindi,Comedy|Horror|Mystery,1994,8.3,Zoya and a hopeless friend plan a harmless prank in a floating market that grows out of hand.
+M0035,The Broken Echo,Hindi,Horror|Family,1999,7.3,Kabir spends a stormy night in a floating market where small things keep going wrong.
+M0069,The Quiet Tide,Telugu,Action|Comedy,2001,6.4,"A former champion, Priya, is pulled back into a fight in a mountain village."
+M0180,The Scarlet Train,Tamil,Mystery|Romance,2018,5.6,Dev is asked to solve a puzzling disappearance in an old theatre.
+M0026,The Silent Orchard,Hindi,Drama|Mystery|Family,2004,5.1,Zoya returns to a quiet school and must face a long-standing family question.
+M0028,The Wild Shadow,Tamil,Thriller|Action|Comedy,2017,5.7,"With only one night to act, Dev races against the clock in a busy city."
+M0145,The Forgotten Tide,English,Drama|Horror|Thriller,1995,6.6,Meera struggles to hold a community together in a coastal town.
+M0066,The Lucky Whisper,English,Romance|Adventure|Drama,2007,8.1,Ravi meets a stranger in a mountain village and a slow friendship begins.
+M0114,The Electric Train,English,Thriller|Mystery,2015,4.3,Meera notices something odd in an old theatre and starts asking dangerous questions.
+M0163,The Rusty Door,Korean,Horror|Adventure,1993,8.2,Sam spends a stormy night in a mountain village where small things keep going wrong.
+M0021,The Wild Train,Hindi,Action|Comedy|Adventure,1998,7.2,"A former champion, Arjun, is pulled back into a fight in a research outpost."
+M0142,The Distant Harbor,English,Thriller|Family|Adventure,1995,4.1,Lena notices something odd in a floating market and starts asking dangerous questions.
+M0011,The Rusty Station,Hindi,Thriller,2020,5.1,"With only one night to act, Ravi races against the clock in a mountain village."
+M0075,The Paper Door,English,Family|Romance,1999,6.5,"A curious child, Priya, befriends an unusual visitor in a floating market."
+M0038,The Restless Train,Malayalam,Family|Action|Drama,2007,7.8,"A curious child, Omar, befriends an unusual visitor in a night train."
+M0089,The Neon Echo,Malayalam,Comedy|Mystery|Family,2008,7.9,Vikram accidentally becomes the star of an old theatre and tries to keep up the act.
+M0102,The Broken Clock,Hindi,Mystery|Comedy,1999,8.9,A coded message sends Arjun on a search through a busy city.
+M0098,The Salted River,Korean,Family|Horror,2007,4.2,"A curious child, Nila, befriends an unusual visitor in a research outpost."
+M0161,The Brave Harbor,English,Family|Adventure|Thriller,1995,4.3,"A curious child, Neel, befriends an unusual visitor in a floating market."
+M0032,The Paper Summit,Tamil,Action|Mystery,2010,6.3,"A former champion, Nila, is pulled back into a fight in a research outpost."
+M0149,The Midnight Market,English,Sci-Fi|Action,2024,6.4,Nila discovers a strange device in a night train that changes how time is felt.
+M0071,The Distant Train,Malayalam,Family|Action|Horror,2025,4.2,Tara and the kids of a night train set out to repair a beloved landmark.
+M0090,The Crimson Tide,English,Mystery|Action,1998,7.1,Sam is asked to solve a puzzling disappearance in a research outpost.
+M0169,The Electric Whisper,English,Sci-Fi|Adventure,2010,5.2,Priya discovers a strange device in a research outpost that changes how time is felt.
+M0082,The Lucky Door,English,Sci-Fi|Family|Comedy,2005,7.2,Omar joins a small crew testing new technology in a busy city.
+M0126,The Borrowed Signal,English,Action|Comedy|Sci-Fi,2009,6.3,Ravi takes on a high-speed mission across a quiet school.
+M0173,The Golden Clock,English,Family|Mystery|Action,1996,6.2,"A curious child, Vikram, befriends an unusual visitor in a floating market."
+M0074,The Frozen Lantern,English,Mystery|Drama,2009,6.8,A coded message sends Meera on a search through an old theatre.
+M0152,The Salted Lantern,Hindi,Mystery|Thriller|Action,1995,5.6,A coded message sends Sam on a search through a research outpost.
+M0058,The Borrowed Shadow,French,Action|Adventure|Mystery,2002,5.5,"A former champion, Arjun, is pulled back into a fight in a night train."
+M0077,The Hidden Station,Malayalam,Sci-Fi|Adventure|Action,2008,7.6,Lena joins a small crew testing new technology in a research outpost.
+M0143,The Rusty Compass,Hindi,Action|Drama,1993,5.2,"A former champion, Meera, is pulled back into a fight in a busy city."
+M0072,The Neon Whisper,English,Romance|Horror|Comedy,2024,6.3,Nila meets a stranger in a quiet school and a slow friendship begins.
+M0064,The Restless Festival,Tamil,Romance|Thriller|Drama,1994,4.8,Two old friends reunite in a research outpost and rethink what they mean to each other.
+M0050,The Midnight Tide,Tamil,Adventure|Horror|Sci-Fi,2011,4.1,Neel leads a small team on a long journey beginning in a busy city.
+M0124,The Distant River,Hindi,Romance|Thriller,2001,7.0,Arjun meets a stranger in a research outpost and a slow friendship begins.
+M0178,The Salted Train,Hindi,Family|Comedy|Sci-Fi,1997,8.9,"A curious child, Asha, befriends an unusual visitor in a research outpost."
+M0068,The Midnight River,Korean,Mystery|Comedy,2010,7.0,Meera is asked to solve a puzzling disappearance in an old theatre.
+M0091,The Lucky Tide,Telugu,Mystery|Sci-Fi,1995,8.5,A coded message sends Dev on a search through a mountain village.
+M0140,The Rusty Summit,Tamil,Sci-Fi|Comedy|Horror,2022,5.9,Meera joins a small crew testing new technology in a quiet school.
+M0088,The Gentle Compass,English,Drama|Horror,2008,9.0,Asha struggles to hold a community together in a floating market.
+M0137,The Lucky Journey,Hindi,Sci-Fi|Family,2008,7.9,Arjun joins a small crew testing new technology in an old theatre.
+M0118,The Scarlet Journey,Tamil,Horror|Comedy,2009,8.7,Priya spends a stormy night in a night train where small things keep going wrong.
+M0045,The Scarlet Island,Hindi,Sci-Fi|Drama|Family,2014,5.4,Priya joins a small crew testing new technology in a busy city.
+M0081,The Gentle Bridge,Telugu,Thriller|Romance|Family,2006,5.7,"With only one night to act, Meera races against the clock in a quiet school."
+M0097,The Borrowed Lantern,Hindi,Adventure|Thriller,2013,7.4,Lena leads a small team on a long journey beginning in a floating market.
+M0135,The Brave Kite,Malayalam,Thriller|Mystery|Adventure,2000,7.6,Dev notices something odd in a quiet school and starts asking dangerous questions.
+M0123,The Quiet Whisper,English,Thriller|Romance|Adventure,2002,8.5,"With only one night to act, Vikram races against the clock in a mountain village."
+M0170,The Neon Island,Tamil,Thriller|Romance,2014,8.3,"With only one night to act, Omar races against the clock in a mountain village."
+M0084,The Paper Market,Tamil,Sci-Fi|Mystery|Horror,2023,6.1,Arjun discovers a strange device in a mountain village that changes how time is felt.
+M0144,The Velvet Harbor,English,Mystery|Adventure|Comedy,2005,7.6,A coded message sends Dev on a search through a coastal town.
+M0054,The Frozen Tide,English,Mystery|Action|Comedy,2002,4.4,A coded message sends Neel on a search through an old theatre.
+M0133,The Crimson Journey,Tamil,Sci-Fi|Action,2003,5.7,Nila joins a small crew testing new technology in an old theatre.
+M0036,The Scarlet Shadow,Hindi,Thriller|Adventure,2025,5.2,Ila notices something odd in a mountain village and starts asking dangerous questions.
+M0016,The Wandering Festival,Tamil,Action|Drama|Sci-Fi,2015,4.7,"A former champion, Ila, is pulled back into a fight in a quiet school."
+M0121,The Velvet Garden,French,Romance|Horror|Comedy,2000,8.0,Two old friends reunite in a busy city and rethink what they mean to each other.
+M0157,The Hollow Orchard,English,Comedy|Thriller,2014,8.6,Priya accidentally becomes the star of a night train and tries to keep up the act.
+M0129,The Forgotten Festival,French,Drama|Family,2023,6.6,Vikram returns to a quiet school and must face a long-standing family question.
+M0106,The Borrowed Whisper,English,Horror|Romance|Family,2018,4.4,Tara spends a stormy night in a mountain village where small things keep going wrong.
